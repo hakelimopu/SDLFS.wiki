@@ -8,9 +8,9 @@ Initialize SDL subsystems
 
 `System (flags)`
 
-| Parameter | Purpose |
-| --- | --- | 
-| flags | Subsystems to initialize|
+| Parameter | Type | Purpose |
+| --- | --- | --- |
+| flags | [Init.Init](Init_Init) | Subsystems to initialize|
 
 ## Methods
 
@@ -22,6 +22,7 @@ Initialize SDL subsystems
 
 ## Usage
 
-`//initialize video and events`
-
-`use system = new Init.System(Init.Init.Video ||| Init.Init.Events)`
+```
+//initialize video and events
+use system = new Init.System(Init.Init.Video ||| Init.Init.Events)
+```
