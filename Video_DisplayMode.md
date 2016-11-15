@@ -4,6 +4,8 @@
 
 Provides information about a particular display adapter's video mode.
 
+[SDL Wiki: SDL_DisplayMode](https://wiki.libsdl.org/SDL_DisplayMode)
+
 ## Fields
 
 | Field | Type | Meaning |

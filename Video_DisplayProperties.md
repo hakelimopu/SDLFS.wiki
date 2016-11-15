@@ -4,6 +4,8 @@
 
 Contains information about currently available display adapters.
 
+[SDL Wiki: SDL_DisplayMode](https://wiki.libsdl.org/SDL_DisplayMode)
+
 ## Fields 
 
 | Field | Type | Meaning |
