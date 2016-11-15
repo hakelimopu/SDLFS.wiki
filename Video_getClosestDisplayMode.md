@@ -2,11 +2,9 @@
 
 ## Purpose
 
-[SDL Wiki Reference: SDL_GetClosestDisplayMode](https://wiki.libsdl.org/SDL_GetClosestDisplayMode)
-
 Find the "closest" video mode to a given set of dimensions.
 
-Dunno how it really works. 
+[SDL Wiki: SDL_GetClosestDisplayMode](https://wiki.libsdl.org/SDL_GetClosestDisplayMode)
 
 ## Parameters
 
