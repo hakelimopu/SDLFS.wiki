@@ -3,7 +3,7 @@
 - [ ] [Drivers, Displays, and Modes](Examples_DriversDisplaysAndModes)
 
 - [ ] [Boilerplates](Boilerplates)
-- [ ] [Event Only](Boilerplates_EventOnlyBoilerplate]
+- [ ] [Event Only](Boilerplates_EventOnlyBoilerplate)
 
 - [ ] [Demos](Demos)
 
