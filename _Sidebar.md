@@ -3,10 +3,10 @@
 - [ ] [Clipboard.getText (function)](Clipboard_getText)
 - [ ] [Clipboard.hasText (function)](Clipboard_hasText)
 
-- [ ] [Error (module)](Error)
-- [ ] [Error.set (function)](Error_set)
-- [ ] [Error.get (function)](Error_get)
-- [ ] [Error.clear (function)](Error_clear)
+[Error (module)](Error)
+* [Error.set (function)](Error_set)
+* [Error.get (function)](Error_get)
+* [Error.clear (function)](Error_clear)
 
 - [ ] [Geometry (module)](Geometry)
 - [ ] [Geometry.Point (type)](Geometry_Point)
